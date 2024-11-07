@@ -12,6 +12,7 @@
 
 ### Модели
 До-обученная модель выложена на (https://huggingface.co/dmibor/ietm_search_and_qa). Для до-обучения (finetuning-а) исходной модели (https://huggingface.co/timpal0l/mdeberta-v3-base-squad2) использовано чуть менее 200 "специфических" вопросов-ответов в разметке squad2 в дополнение к тренировочному датасету squad 2.0 с использованием инcтрумента разметки https://github.com/cdqa-suite/cdQA-annotator
+
 ![](https://github.com/dborozdin/ietm_search_and_qa/blob/main/annotator.png)
 
 ### Макет интерфейса
