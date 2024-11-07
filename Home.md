@@ -8,9 +8,14 @@
 
 2. Ответы на вопросы (классическая задача "Question answering" в задачах NLP)
 
-Тут задача классическая, но чтобы можно было искать более сложные случаи типа "Что входит в состав подвески двигателя?" требуется предобработка исходных данных и используется дообученная модель (https://huggingface.co/dmibor/ietm_search_and_qa). Для дообучения (finetuning-а) исходной модели (https://huggingface.co/timpal0l/mdeberta-v3-base-squad2) использовано чуть менее 200 "специфических" вопросов-ответов в разметке squad2 в дополнение к тренировочному датасету squad 2.0 
+Тут задача классическая, но чтобы можно было искать более сложные случаи типа "Что входит в состав подвески двигателя?" требуется предобработка исходных данных и finetuning модели
 
-Для демонстрации в папку publications загружены публикация на русском языке ("Demo publication in Russian") и публикация ASD S1000D issue 5 "bike dataset" на английском языке (Bike Data Set for Release number 5.0). Для обоих публикаций вложенная папка "index" содержит файлы токенизатора и "индексные" csv файлы, по которым и ведется поиск и вопросы/ответы.
+### Модели
+До-обученная модель выложена на (https://huggingface.co/dmibor/ietm_search_and_qa). Для до-обучения (finetuning-а) исходной модели (https://huggingface.co/timpal0l/mdeberta-v3-base-squad2) использовано чуть менее 200 "специфических" вопросов-ответов в разметке squad2 в дополнение к тренировочному датасету squad 2.0 с использованием инcтрумента разметки https://github.com/cdqa-suite/cdQA-annotator
+![](https://github.com/dborozdin/ietm_search_and_qa/blob/main/annotator.png)
+
+### Макет интерфейса
+Для демонстрации в папку publications загружены публикация на русском языке ("Demo publication in Russian") и публикация ASD S1000D issue 5 "bike dataset" на английском языке (Bike Data Set for Release number 5.0). Для обоих публикаций вложенная папка "index" содержит файлы токенизатора и "индексные" csv файлы, по которым и ведется поиск и формируются ответы на вопросы.
 
 Попробовать работу приложения можно на сервисе streamlit (https://ietmsearch.streamlit.app/). Ниже приведены экранные формы для поиска и вопросов-ответов ![](https://github.com/dborozdin/ietm_search_and_qa/blob/main/streamlit_deploy_search.png)
 
