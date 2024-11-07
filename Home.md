@@ -12,7 +12,7 @@
 
 Для демонстрации в папку publications загружены публикация на русском языке ("Demo publication in Russian") и публикация ASD S1000D issue 5 "bike dataset" на английском языке (Bike Data Set for Release number 5.0). Для обоих публикаций вложенная папка "index" содержит файлы токенизатора и "индексные" csv файлы, по которым и ведется поиск и вопросы/ответы.
 
-Попробовать работу приложения можно на сервисе streamlit (https://ietmsearch.streamlit.app/). Ниже приведены экранные формы для поиска и вопросов-ответов ![](streamlit_deploy_search.png)
-![](streamlit_deploy_qa.png)
+Попробовать работу приложения можно на сервисе streamlit (https://ietmsearch.streamlit.app/). Ниже приведены экранные формы для поиска и вопросов-ответов ![](https://github.com/dborozdin/ietm_search_and_qa/streamlit_deploy_search.png)
+![](https://github.com/dborozdin/ietm_search_and_qa/streamlit_deploy_qa.png)
 
 
